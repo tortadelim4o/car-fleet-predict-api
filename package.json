@@ -1,0 +1,27 @@
+{
+  "name": "ia",
+  "version": "1.0.0",
+  "description": "API de previsão de clientes com IA",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "api",
+    "ia",
+    "previsao",
+    "fastify"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "openai": "^5.19.1",
+    "fastify": "^4.24.3",
+    "@fastify/env": "^4.2.0",
+    "@fastify/jwt": "^7.2.4",
+    "dotenv": "^16.3.1"
+  }
+}
